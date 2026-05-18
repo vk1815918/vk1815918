@@ -2,9 +2,9 @@
 
 Software engineer working at the intersection of distributed systems, AI infrastructure, and intelligent systems.
 
-Currently SWE Intern @ Snowflake (Menlo Park) ❄️  
+Currently SWE Intern @ Citadel Securities - Options Market Making.
 
-Previously @ Scale AI (GenAI) and Capital One.
+Previously @ Snowflake, Scale AI, and Capital One.
 
 Computer Science @ UT Dallas.
 
