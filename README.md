@@ -2,9 +2,9 @@
 
 Software engineer working at the intersection of distributed systems, AI infrastructure, and intelligent systems.
 
-Currently SWE Intern @ Citadel Securities
+Currently working on Nodus (YC F26)
 
-Previously @ Snowflake, Scale AI, Capital One, and Cadence.
+Previously @ Citadel Securities, Snowflake, Scale AI, Capital One, and Cadence.
 
 Computer Science @ UT Dallas.
 
