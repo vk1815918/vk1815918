@@ -2,7 +2,7 @@
 
 Software engineer working at the intersection of distributed systems, AI infrastructure, and intelligent systems.
 
-Currently working on Nodus (YC F26)
+Currently working on Nodus Compute (YC F26)
 
 Previously @ Citadel Securities, Snowflake, Scale AI, Capital One, and Cadence.
 
